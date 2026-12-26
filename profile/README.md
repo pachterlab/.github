@@ -63,11 +63,13 @@ These repositories contain code, analyses, and formal proofs accompanying papers
 
 - [JGP_2026](https://github.com/pachterlab/JGP_2026)
 - [LDBCCDWHPG_2026](https://github.com/pachterlab/Goentoro)
+- [OP_2026](https://github.com/pachterlab/OP_2026)
 - [P_2026](https://github.com/pachterlab/P_2026)
 - [P_2026_2](https://github.com/pachterlab/P_2026_2)
 - [P_2026_Bandelt-Dress](https://github.com/pachterlab/P_2026_Bandelt-Dress)
 - [RP_2026](https://github.com/pachterlab/attainable_information_figures)
 - [RP_2026_2](https://github.com/pachterlab/RP_2026_2)
+- [S_2026](https://github.com/pachterlab/maass-density)
 - [SEP_2026](https://github.com/pachterlab/SEP_2026)
 - [SP_2026](https://github.com/pachterlab/SP_2026)
 - [FFP_2025](https://github.com/pachterlab/FFP_2025)
