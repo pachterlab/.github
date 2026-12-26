@@ -156,6 +156,7 @@ These repositories contain code, analyses, and formal proofs accompanying papers
 - [PBPMP_2017](https://github.com/pachterlab/sleuth_paper_analysis)
 - [LTAP_2017](https://github.com/pachterlab/PROBer_paper_analysis)
 - [BPMP_2016](https://github.com/pachterlab/kallisto_paper_analysis)
+- [SP_2007](https://github.com/pachterlab/SP_2007)
 - [BP_2004](https://github.com/pachterlab/BP_2004)
 
 </details>
